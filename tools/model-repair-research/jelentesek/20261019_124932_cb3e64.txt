@@ -1,0 +1,16 @@
+﻿ISMERETLEN MODELL ELLENŐRZÉSE
+Ez az eszköz nem módosít és nem javít modelleket.
+
+Fájl: C:\Users\suhak\AppData\Local\Temp\claude\D--fay-models\bddba3e1-1a7e-4272-8e82-850f4ab07171\scratchpad\bad\see_models_34b3358b\stream\seedrop_badge.ydr
+Eredmény: A korábbi rossz mintákban is látott jelölő megtalálható, lehetséges vertexbuffer mellett. Ez átalakított vertexadatokra utalhat. Az automatikus javításhoz szükséges képlet még nem ismert.
+Kibontott méret: 16384 bájt
+Jelölők: 1; lehetséges vertexbufferek: 1
+  0x1f60: 172 vertex, 36 bájt/vertex
+Megjegyzés: A tömörített adatfolyam után további bájtok találhatók.
+
+Fájl: C:\Users\suhak\AppData\Local\Temp\claude\D--fay-models\bddba3e1-1a7e-4272-8e82-850f4ab07171\scratchpad\fixz\see_models_34b3358b\stream\seedrop_badge.ydr
+Eredmény: Az RSC7 adatfolyam kibontható, a vizsgált jelölő nem található. Ez önmagában nem bizonyítja, hogy a modell hibátlan.
+Kibontott méret: 16384 bájt
+Jelölők: 0; lehetséges vertexbufferek: 0
+
+A geometria helyességét és a játékbeli működést ez a vizsgálat nem igazolja.

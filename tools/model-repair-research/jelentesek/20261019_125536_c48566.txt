@@ -1,0 +1,11 @@
+﻿ISMERETLEN MODELL ELLENŐRZÉSE
+Ez az eszköz nem módosít és nem javít modelleket.
+
+Fájl: C:\Users\suhak\Desktop\asdasdgpt\see_models_hospital_68ee9278\stream\lobby_shirt.ydr
+Eredmény: A korábbi rossz mintákban is látott jelölő megtalálható, lehetséges vertexbuffer mellett. Ez átalakított vertexadatokra utalhat. Az automatikus javításhoz szükséges képlet még nem ismert.
+Kibontott méret: 24576 bájt
+Jelölők: 1; lehetséges vertexbufferek: 1
+  0x4b10: 271 vertex, 52 bájt/vertex
+Megjegyzés: A tömörített adatfolyam után további bájtok találhatók.
+
+A geometria helyességét és a játékbeli működést ez a vizsgálat nem igazolja.

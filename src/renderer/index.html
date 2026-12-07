@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' https: data:; base-uri 'none'; form-action 'none'">
+    <title>fayRPG</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+    <header class="titlebar">
+        <div class="brand">
+            <span class="logo"><span class="logo-a">fay</span><span class="logo-b">RPG</span></span>
+            <span class="brand-sub">Launcher</span>
+        </div>
+        <nav class="tabs">
+            <button class="tab active" data-page="home">Főoldal</button>
+            <button class="tab" data-page="news">Hírek<span class="tab-badge" id="news-badge" hidden></span></button>
+            <button class="tab" data-page="settings">Beállítások</button>
+        </nav>
+        <div class="win-controls">
+            <button id="win-min" title="Kis méret" data-icon="minimize"></button>
+            <button id="win-max" title="Teljes méret" data-icon="maximize"></button>
+            <button id="win-close" class="close" title="Bezárás" data-icon="close"></button>
+        </div>
+    </header>
+
+    <div class="banner" id="update-banner" hidden>
+        <span data-icon="sparkle"></span>
+        <span id="update-text">Új launcher-verzió érhető el.</span>
+        <button class="btn btn-light btn-sm" id="update-install">Újraindítás és frissítés</button>
+    </div>
+
+    <main>
+        <!-- FŐOLDAL -->
+        <section class="page active" id="page-home">
+            <div class="home-grid">
+                <article class="hero" id="hero">
+                    <div class="hero-media" id="hero-media"></div>
+                    <div class="hero-shade"></div>
+                    <div class="hero-content">
+                        <div class="meta"><span class="tag" id="hero-tag"></span><span class="date" id="hero-date"></span></div>
+                        <h1 id="hero-title"></h1>
+                        <p id="hero-summary"></p>
+                        <button class="btn btn-glass" id="hero-read">Olvass tovább <span data-icon="arrow"></span></button>
+                    </div>
+                    <div class="hero-dots" id="hero-dots"></div>
+                </article>
+
+                <aside class="side">
+                    <div class="card server-card">
+                        <div class="card-head">
+                            <span class="card-title">Szerver</span>
+                            <button class="icon-btn" id="status-refresh" title="Frissítés" data-icon="refresh"></button>
+                        </div>
+                        <div class="status-line"><span class="dot" id="status-dot"></span><span id="status-text">Kapcsolódás…</span></div>
+                        <div class="players">
+                            <span class="players-num" id="players-num">–</span>
+                            <span class="players-max" id="players-max"></span>
+                        </div>
+                        <div class="meter"><div class="meter-fill" id="players-meter"></div></div>
+                        <div class="stats">
+                            <div><span class="stat-label">Várólista</span><span class="stat-value" id="stat-queue">–</span></div>
+                            <div><span class="stat-label">Ping</span><span class="stat-value" id="stat-ping">–</span></div>
+                        </div>
+                    </div>
+
+                    <div class="card latest">
+                        <div class="card-head"><span class="card-title">Legfrissebb</span></div>
+                        <ul class="mini-news" id="mini-news"></ul>
+                    </div>
+
+                    <div class="socials" id="socials"></div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- HÍREK -->
+        <section class="page" id="page-news">
+            <div class="page-head">
+                <div>
+                    <h2>Hírek</h2>
+                    <p class="muted" id="news-source"></p>
+                </div>
+                <button class="btn btn-ghost btn-sm" id="news-refresh"><span data-icon="refresh"></span> Frissítés</button>
+            </div>
+            <div class="news-grid" id="news-grid"></div>
+        </section>
+
+        <!-- BEÁLLÍTÁSOK -->
+        <section class="page" id="page-settings">
+            <div class="page-head"><h2>Beállítások</h2></div>
+            <div class="settings-grid">
+                <div class="card">
+                    <div class="card-title">FiveM</div>
+                    <div class="row">
+                        <div class="row-text">
+                            <strong>Telepítés helye</strong>
+                            <span class="path" id="fivem-path">Keresés…</span>
+                        </div>
+                        <span class="pill" id="fivem-mode"></span>
+                    </div>
+                    <div class="btn-row">
+                        <button class="btn btn-ghost btn-sm" id="fivem-browse"><span data-icon="folder"></span> Tallózás…</button>
+                        <button class="btn btn-ghost btn-sm" id="fivem-reset">Automatikus</button>
+                        <button class="btn btn-ghost btn-sm" id="fivem-open">Mappa megnyitása</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Karbantartás</div>
+                    <div class="row">
+                        <div class="row-text">
+                            <strong>FiveM cache törlése</strong>
+                            <span class="muted">Betöltési hibáknál, fekete képernyőnél vagy hiányzó textúráknál segít. A GTA-fájlok maradnak. <span id="cache-size"></span></span>
+                        </div>
+                        <button class="btn btn-danger btn-sm" id="cache-clear"><span data-icon="trash"></span> Törlés</button>
+                    </div>
+                    <div class="row">
+                        <div class="row-text"><strong>Naplók</strong><span class="muted">Hibabejelentéshez csatold a Discordon.</span></div>
+                        <div class="btn-row tight">
+                            <button class="btn btn-ghost btn-sm" id="logs-fivem">FiveM</button>
+                            <button class="btn btn-ghost btn-sm" id="logs-launcher">Launcher</button>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="row-text"><strong>Screenshotok</strong><span class="muted">Játék közben a Print Screen gombbal készíthetsz képet.</span></div>
+                        <button class="btn btn-ghost btn-sm" id="open-screenshots"><span data-icon="folder"></span> Mappa megnyitása</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Launcher</div>
+                    <div class="row">
+                        <div class="row-text"><strong>A játék indítása után</strong><span class="muted">Mi történjen a launcher ablakával.</span></div>
+                    </div>
+                    <div class="segmented" id="after-launch">
+                        <button data-value="tray">Tálcára</button>
+                        <button data-value="minimize">Kis méret</button>
+                        <button data-value="keep">Nyitva marad</button>
+                    </div>
+                    <label class="row toggle-row">
+                        <div class="row-text"><strong>Indítás a Windows-zal</strong><span class="muted">A tálcán indul el, nem nyit ablakot.</span></div>
+                        <input type="checkbox" class="toggle" id="autostart">
+                    </label>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Névjegy</div>
+                    <div class="row">
+                        <div class="row-text"><strong>fayRPG</strong><span class="muted" id="about-version"></span></div>
+                        <button class="btn btn-ghost btn-sm" id="update-check">Frissítések keresése</button>
+                    </div>
+                    <div class="row">
+                        <div class="row-text"><strong>Serial</strong><span class="path" id="about-serial">Ellenőrzés…</span><span class="muted" id="about-identity"></span></div>
+                    </div>
+                    <div class="row">
+                        <div class="row-text"><strong>Hitelesítés</strong><span class="muted" id="about-auth">Még nincs hitelesítve</span></div>
+                    </div>
+                    <div class="btn-row" id="about-links"></div>
+                    <div class="row">
+                        <div class="row-text"><strong>FayGuard</strong><span class="muted" id="about-guard">Játékindításra vár</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-status" id="footer-status" hidden>
+            <span class="footer-status-text" id="footer-status-text"></span>
+            <div class="footer-status-track"><div class="footer-status-fill" id="footer-status-fill"></div></div>
+        </div>
+        <div class="footer-main">
+            <div class="footer-left">
+                <div class="fivem-state" id="fivem-state"></div>
+                <div class="version" id="footer-version"></div>
+            </div>
+            <div class="play-area">
+                <div class="play-info">
+                    <strong id="play-info-title"></strong>
+                    <span id="play-info-sub"></span>
+                </div>
+                <button class="play-btn" id="play-btn" data-mode="idle">
+                    <span class="play-label" id="play-label">JÁTÉK</span>
+                    <span class="play-sub" id="play-sub"></span>
+                    <span class="play-progress" id="play-progress"></span>
+                </button>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<div class="modal" id="modal" hidden>
+    <div class="modal-box" id="modal-box" role="dialog" aria-modal="true"></div>
+</div>
+<div class="toasts" id="toasts"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

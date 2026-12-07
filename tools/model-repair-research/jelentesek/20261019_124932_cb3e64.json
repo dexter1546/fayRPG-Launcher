@@ -1,0 +1,46 @@
+[
+  {
+    "file": "C:\\Users\\suhak\\AppData\\Local\\Temp\\claude\\D--fay-models\\bddba3e1-1a7e-4272-8e82-850f4ab07171\\scratchpad\\bad\\see_models_34b3358b\\stream\\seedrop_badge.ydr",
+    "repaired": false,
+    "reference_used": false,
+    "file_bytes": 7684,
+    "format": "RSC7",
+    "version": 165,
+    "raw_bytes": 16384,
+    "system_bytes": 16384,
+    "graphics_bytes": 0,
+    "markers": [
+      "0x1f60"
+    ],
+    "buffer_candidates": [
+      {
+        "marker_offset": "0x1f60",
+        "vertex_count": 172,
+        "stride": 36,
+        "data_offset": "0xd0",
+        "descriptor_bytes": 32
+      }
+    ],
+    "warnings": [
+      "A tömörített adatfolyam után további bájtok találhatók."
+    ],
+    "status": "MARKED_BUFFER_CANDIDATES",
+    "message": "A korábbi rossz mintákban is látott jelölő megtalálható, lehetséges vertexbuffer mellett. Ez átalakított vertexadatokra utalhat. Az automatikus javításhoz szükséges képlet még nem ismert."
+  },
+  {
+    "file": "C:\\Users\\suhak\\AppData\\Local\\Temp\\claude\\D--fay-models\\bddba3e1-1a7e-4272-8e82-850f4ab07171\\scratchpad\\fixz\\see_models_34b3358b\\stream\\seedrop_badge.ydr",
+    "repaired": false,
+    "reference_used": false,
+    "file_bytes": 5154,
+    "format": "RSC7",
+    "version": 165,
+    "raw_bytes": 16384,
+    "system_bytes": 16384,
+    "graphics_bytes": 0,
+    "markers": [],
+    "buffer_candidates": [],
+    "warnings": [],
+    "status": "NO_KNOWN_MARKER",
+    "message": "Az RSC7 adatfolyam kibontható, a vizsgált jelölő nem található. Ez önmagában nem bizonyítja, hogy a modell hibátlan."
+  }
+]

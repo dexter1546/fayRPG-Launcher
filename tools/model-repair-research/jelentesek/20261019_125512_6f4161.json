@@ -1,0 +1,70 @@
+[
+  {
+    "file": "C:\\Users\\suhak\\Desktop\\asdasdgpt\\see_models_hospital_68ee9278\\stream\\changer_bench.ydr",
+    "repaired": false,
+    "reference_used": false,
+    "file_bytes": 379408,
+    "format": "RSC7",
+    "version": 165,
+    "raw_bytes": 409600,
+    "system_bytes": 409600,
+    "graphics_bytes": 0,
+    "markers": [
+      "0x1f730",
+      "0x1f7b0",
+      "0x1f830",
+      "0x1f8b0",
+      "0x63f10",
+      "0x63f90"
+    ],
+    "buffer_candidates": [
+      {
+        "marker_offset": "0x1f730",
+        "vertex_count": 929,
+        "stride": 52,
+        "data_offset": "0x34180",
+        "descriptor_bytes": 32
+      },
+      {
+        "marker_offset": "0x1f7b0",
+        "vertex_count": 3520,
+        "stride": 36,
+        "data_offset": "0xd0",
+        "descriptor_bytes": 32
+      },
+      {
+        "marker_offset": "0x1f830",
+        "vertex_count": 301,
+        "stride": 52,
+        "data_offset": "0x53a10",
+        "descriptor_bytes": 32
+      },
+      {
+        "marker_offset": "0x1f8b0",
+        "vertex_count": 1546,
+        "stride": 52,
+        "data_offset": "0x40000",
+        "descriptor_bytes": 32
+      },
+      {
+        "marker_offset": "0x63f10",
+        "vertex_count": 126,
+        "stride": 36,
+        "data_offset": "0x5e060",
+        "descriptor_bytes": 32
+      },
+      {
+        "marker_offset": "0x63f90",
+        "vertex_count": 2286,
+        "stride": 36,
+        "data_offset": "0x20000",
+        "descriptor_bytes": 32
+      }
+    ],
+    "warnings": [
+      "A tömörített adatfolyam után további bájtok találhatók."
+    ],
+    "status": "MARKED_BUFFER_CANDIDATES",
+    "message": "A korábbi rossz mintákban is látott jelölő megtalálható, lehetséges vertexbuffer mellett. Ez átalakított vertexadatokra utalhat. Az automatikus javításhoz szükséges képlet még nem ismert."
+  }
+]

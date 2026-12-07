@@ -1,0 +1,12 @@
+{
+  "news": [
+    {
+      "id": "welcome",
+      "title": "Üdv a fayRPG Launcherben!",
+      "tag": "Launcher",
+      "date": "2026-09-26",
+      "summary": "A hírek most nem érhetők el. Ellenőrizd a szerver állapotát, és nézz be a Discordra a friss információkért!",
+      "body": "A hírek most nem érhetők el. Lehet, hogy a hírforrás nincs beállítva, vagy átmeneti kapcsolati hiba történt.\n\nA **Játék** gomb a hitelesítés ellenőrzése után indítja el a FiveM-et. Friss információkért nézz be a Discord szerverünkre!"
+    }
+  ]
+}

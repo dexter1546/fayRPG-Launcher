@@ -1,0 +1,30 @@
+[
+  {
+    "file": "C:\\Users\\suhak\\Desktop\\asdasdgpt\\see_models_hospital_68ee9278\\stream\\lobby_shirt.ydr",
+    "repaired": false,
+    "reference_used": false,
+    "file_bytes": 15286,
+    "format": "RSC7",
+    "version": 165,
+    "raw_bytes": 24576,
+    "system_bytes": 24576,
+    "graphics_bytes": 0,
+    "markers": [
+      "0x4b10"
+    ],
+    "buffer_candidates": [
+      {
+        "marker_offset": "0x4b10",
+        "vertex_count": 271,
+        "stride": 52,
+        "data_offset": "0xd0",
+        "descriptor_bytes": 32
+      }
+    ],
+    "warnings": [
+      "A tömörített adatfolyam után további bájtok találhatók."
+    ],
+    "status": "MARKED_BUFFER_CANDIDATES",
+    "message": "A korábbi rossz mintákban is látott jelölő megtalálható, lehetséges vertexbuffer mellett. Ez átalakított vertexadatokra utalhat. Az automatikus javításhoz szükséges képlet még nem ismert."
+  }
+]

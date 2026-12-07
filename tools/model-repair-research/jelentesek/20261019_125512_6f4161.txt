@@ -1,0 +1,16 @@
+﻿ISMERETLEN MODELL ELLENŐRZÉSE
+Ez az eszköz nem módosít és nem javít modelleket.
+
+Fájl: C:\Users\suhak\Desktop\asdasdgpt\see_models_hospital_68ee9278\stream\changer_bench.ydr
+Eredmény: A korábbi rossz mintákban is látott jelölő megtalálható, lehetséges vertexbuffer mellett. Ez átalakított vertexadatokra utalhat. Az automatikus javításhoz szükséges képlet még nem ismert.
+Kibontott méret: 409600 bájt
+Jelölők: 6; lehetséges vertexbufferek: 6
+  0x1f730: 929 vertex, 52 bájt/vertex
+  0x1f7b0: 3520 vertex, 36 bájt/vertex
+  0x1f830: 301 vertex, 52 bájt/vertex
+  0x1f8b0: 1546 vertex, 52 bájt/vertex
+  0x63f10: 126 vertex, 36 bájt/vertex
+  0x63f90: 2286 vertex, 36 bájt/vertex
+Megjegyzés: A tömörített adatfolyam után további bájtok találhatók.
+
+A geometria helyességét és a játékbeli működést ez a vizsgálat nem igazolja.

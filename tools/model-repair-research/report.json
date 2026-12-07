@@ -1,0 +1,1210 @@
+{
+  "purpose": "Hypothesis testing, not a generic fixer",
+  "limitations": "No descriptor-to-transform formula proven. No files repaired. PRNG search only covers the named bounded hypotheses.",
+  "results": [
+    {
+      "file": "b_seedrop_badge.bin",
+      "buffers": [
+        {
+          "marker_offset": "0x1f60",
+          "stride": 36,
+          "vertex_count": 172,
+          "descriptor": "d4f8147c052598c0d7fa147d05289ac07f0c3e871072a942109b6bceaa514678",
+          "small_byte_relations": [
+            {
+              "rows": [
+                0,
+                1
+              ],
+              "operation": "reverse_subtract",
+              "values": [
+                3,
+                2,
+                0,
+                1,
+                0,
+                3,
+                2,
+                0
+              ]
+            }
+          ],
+          "reference_fit_counts": {
+            "position_matched": 172,
+            "normal_matched": 172,
+            "uv_matched": 172
+          },
+          "unmatched_examples": [],
+          "first_position_fits": [
+            [
+              [
+                "rotate_then_add",
+                0,
+                4177260544
+              ],
+              [
+                "add_then_rotate",
+                0,
+                4177260544
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                0,
+                1604538986
+              ],
+              [
+                "add_then_rotate",
+                0,
+                1604538986
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                0,
+                3298413440
+              ],
+              [
+                "add_then_rotate",
+                0,
+                3298413440
+              ]
+            ],
+            [
+              [
+                "add_then_rotate",
+                26,
+                34831290
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                8,
+                1690245672
+              ],
+              [
+                "add_then_rotate",
+                24,
+                677691162
+              ]
+            ],
+            [
+              [
+                "rotate_then_xor",
+                13,
+                2106159789
+              ],
+              [
+                "xor_then_rotate",
+                19,
+                2506878027
+              ]
+            ],
+            [
+              [
+                "add_then_rotate",
+                8,
+                156235910
+              ],
+              [
+                "rotate_then_add",
+                24,
+                2248757240
+              ]
+            ],
+            [
+              [
+                "add_then_rotate",
+                10,
+                3237472170
+              ]
+            ]
+          ],
+          "prng_hypotheses_checked": 375936,
+          "prng_hits": []
+        }
+      ]
+    },
+    {
+      "file": "b_seedrop_bandage.bin",
+      "buffers": [
+        {
+          "marker_offset": "0x1c90",
+          "stride": 36,
+          "vertex_count": 148,
+          "descriptor": "a62e2325943ee75aa42d2225963ce759ea71656cbd4028ed4e6d516dc876147b",
+          "small_byte_relations": [
+            {
+              "rows": [
+                0,
+                1
+              ],
+              "operation": "xor",
+              "values": [
+                2,
+                3,
+                1,
+                0,
+                2,
+                2,
+                0,
+                3
+              ]
+            }
+          ],
+          "reference_fit_counts": {
+            "position_matched": 116,
+            "normal_unmatched": 28,
+            "uv_unmatched": 31,
+            "normal_matched": 120,
+            "uv_matched": 117,
+            "position_unmatched": 32
+          },
+          "unmatched_examples": [
+            [
+              0,
+              "normal"
+            ],
+            [
+              0,
+              "uv"
+            ],
+            [
+              3,
+              "normal"
+            ],
+            [
+              4,
+              "uv"
+            ],
+            [
+              5,
+              "position"
+            ],
+            [
+              12,
+              "normal"
+            ],
+            [
+              15,
+              "position"
+            ],
+            [
+              15,
+              "uv"
+            ],
+            [
+              19,
+              "normal"
+            ],
+            [
+              20,
+              "position"
+            ]
+          ],
+          "first_position_fits": [
+            [
+              [
+                "rotate_then_add",
+                0,
+                4253255680
+              ],
+              [
+                "add_then_rotate",
+                0,
+                4253255680
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                0,
+                440586420
+              ],
+              [
+                "add_then_rotate",
+                0,
+                440586420
+              ]
+            ],
+            [
+              [
+                "rotate_then_xor",
+                13,
+                3986272490
+              ],
+              [
+                "xor_then_rotate",
+                19,
+                2270653645
+              ]
+            ],
+            [
+              [
+                "add_then_rotate",
+                12,
+                240307532
+              ]
+            ],
+            [
+              [
+                "xor_then_rotate",
+                7,
+                2907005337
+              ],
+              [
+                "rotate_then_xor",
+                25,
+                861571779
+              ]
+            ],
+            [],
+            [
+              [
+                "rotate_then_add",
+                0,
+                3044780292
+              ],
+              [
+                "add_then_rotate",
+                0,
+                3044780292
+              ]
+            ],
+            [
+              [
+                "add_then_rotate",
+                24,
+                3002697368
+              ]
+            ]
+          ],
+          "prng_hypotheses_checked": 378048,
+          "prng_hits": []
+        }
+      ]
+    },
+    {
+      "file": "b_seedrop_carkey1.bin",
+      "buffers": [
+        {
+          "marker_offset": "0x42b0",
+          "stride": 36,
+          "vertex_count": 96,
+          "descriptor": "834ad331dc7c2dc018000818081818107d238cad9d7a88c2a81046f68bb42210",
+          "small_byte_relations": [],
+          "reference_fit_counts": {
+            "position_matched": 96,
+            "normal_matched": 96,
+            "uv_matched": 96
+          },
+          "unmatched_examples": [],
+          "first_position_fits": [
+            [
+              [
+                "rotate_then_add",
+                0,
+                262541312
+              ],
+              [
+                "add_then_rotate",
+                0,
+                262541312
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                3,
+                808711651
+              ]
+            ],
+            [
+              [
+                "rotate_then_xor",
+                1,
+                2106927169
+              ],
+              [
+                "xor_then_rotate",
+                31,
+                3200947232
+              ]
+            ],
+            [
+              [
+                "xor_then_rotate",
+                15,
+                2877875367
+              ],
+              [
+                "rotate_then_xor",
+                17,
+                3377420049
+              ]
+            ],
+            [
+              [
+                "xor_then_rotate",
+                11,
+                1537780968
+              ],
+              [
+                "rotate_then_xor",
+                21,
+                2634773781
+              ]
+            ],
+            [
+              [
+                "xor_then_rotate",
+                14,
+                508346095
+              ],
+              [
+                "rotate_then_xor",
+                18,
+                4223433010
+              ]
+            ],
+            [
+              [
+                "xor_then_rotate",
+                15,
+                2887286965
+              ],
+              [
+                "rotate_then_xor",
+                17,
+                23812145
+              ]
+            ],
+            [
+              [
+                "rotate_then_xor",
+                13,
+                3068749965
+              ],
+              [
+                "xor_then_rotate",
+                19,
+                1148041035
+              ]
+            ]
+          ],
+          "prng_hypotheses_checked": 378048,
+          "prng_hits": []
+        },
+        {
+          "marker_offset": "0x4330",
+          "stride": 36,
+          "vertex_count": 71,
+          "descriptor": "b2f54bc1dd68a099b1f54bc1de6aa09bd61ddd4365b8e2a8d3c959ba0b0891ad",
+          "small_byte_relations": [
+            {
+              "rows": [
+                0,
+                1
+              ],
+              "operation": "xor",
+              "values": [
+                3,
+                0,
+                0,
+                0,
+                3,
+                2,
+                0,
+                2
+              ]
+            }
+          ],
+          "reference_fit_counts": {
+            "position_matched": 71,
+            "normal_matched": 71,
+            "uv_matched": 71
+          },
+          "unmatched_examples": [],
+          "first_position_fits": [
+            [
+              [
+                "add_then_rotate",
+                4,
+                127926268
+              ]
+            ],
+            [
+              [
+                "add_then_rotate",
+                6,
+                4051311738
+              ]
+            ],
+            [
+              [
+                "add_then_rotate",
+                28,
+                2936156612
+              ]
+            ],
+            [
+              [
+                "add_then_rotate",
+                6,
+                3787534458
+              ],
+              [
+                "rotate_then_add",
+                26,
+                3884385474
+              ]
+            ],
+            [
+              [
+                "add_then_rotate",
+                10,
+                2852137334
+              ]
+            ],
+            [
+              [
+                "add_then_rotate",
+                8,
+                3187450456
+              ]
+            ],
+            [
+              [
+                "add_then_rotate",
+                18,
+                2590169038
+              ]
+            ],
+            [
+              [
+                "add_then_rotate",
+                28,
+                1992012164
+              ]
+            ]
+          ],
+          "prng_hypotheses_checked": 378048,
+          "prng_hits": []
+        },
+        {
+          "marker_offset": "0x43b0",
+          "stride": 36,
+          "vertex_count": 4,
+          "descriptor": "d6297654b98d5dbfd6297657b88d5cbf7a799afec894e6c10001018181000100",
+          "small_byte_relations": [
+            {
+              "rows": [
+                0,
+                1
+              ],
+              "operation": "xor",
+              "values": [
+                0,
+                0,
+                0,
+                3,
+                1,
+                0,
+                1,
+                0
+              ]
+            }
+          ],
+          "reference_fit_counts": {
+            "position_matched": 4,
+            "normal_matched": 4,
+            "uv_matched": 4
+          },
+          "unmatched_examples": [],
+          "first_position_fits": [
+            [
+              [
+                "rotate_then_add",
+                0,
+                32768
+              ],
+              [
+                "add_then_rotate",
+                0,
+                32768
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                0,
+                2538006336
+              ],
+              [
+                "add_then_rotate",
+                0,
+                2538006336
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                0,
+                784545564
+              ],
+              [
+                "add_then_rotate",
+                0,
+                784545564
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                0,
+                235078882
+              ],
+              [
+                "add_then_rotate",
+                0,
+                235078882
+              ]
+            ]
+          ],
+          "prng_hypotheses_checked": 367488,
+          "prng_hits": []
+        },
+        {
+          "marker_offset": "0x4430",
+          "stride": 36,
+          "vertex_count": 205,
+          "descriptor": "a0c7b41b807b7139a1cab41b817c7339e14be02d808f934d21d967768095b7de",
+          "small_byte_relations": [
+            {
+              "rows": [
+                0,
+                1
+              ],
+              "operation": "reverse_subtract",
+              "values": [
+                1,
+                3,
+                0,
+                0,
+                1,
+                1,
+                2,
+                0
+              ]
+            }
+          ],
+          "reference_fit_counts": {
+            "position_matched": 148,
+            "normal_matched": 158,
+            "uv_unmatched": 62,
+            "normal_unmatched": 47,
+            "uv_matched": 143,
+            "position_unmatched": 57
+          },
+          "unmatched_examples": [
+            [
+              0,
+              "uv"
+            ],
+            [
+              1,
+              "normal"
+            ],
+            [
+              3,
+              "uv"
+            ],
+            [
+              4,
+              "position"
+            ],
+            [
+              4,
+              "uv"
+            ],
+            [
+              5,
+              "position"
+            ],
+            [
+              7,
+              "position"
+            ],
+            [
+              8,
+              "position"
+            ],
+            [
+              9,
+              "position"
+            ],
+            [
+              10,
+              "normal"
+            ]
+          ],
+          "first_position_fits": [
+            [
+              [
+                "rotate_then_add",
+                0,
+                4177289472
+              ],
+              [
+                "add_then_rotate",
+                0,
+                4177289472
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                0,
+                4286081092
+              ],
+              [
+                "add_then_rotate",
+                0,
+                4286081092
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                0,
+                3513194646
+              ],
+              [
+                "add_then_rotate",
+                0,
+                3513194646
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                24,
+                2183251976
+              ]
+            ],
+            [],
+            [],
+            [
+              [
+                "rotate_then_add",
+                0,
+                3099174622
+              ],
+              [
+                "add_then_rotate",
+                0,
+                3099174622
+              ]
+            ],
+            []
+          ],
+          "prng_hypotheses_checked": 378048,
+          "prng_hits": []
+        }
+      ]
+    },
+    {
+      "file": "b_seedrop_carkey2.bin",
+      "buffers": [
+        {
+          "marker_offset": "0x42b0",
+          "stride": 36,
+          "vertex_count": 94,
+          "descriptor": "3a708ece89e9a6013a738dcd88e8a5024f9393529938eb03478137a4e6f57ad0",
+          "small_byte_relations": [
+            {
+              "rows": [
+                0,
+                1
+              ],
+              "operation": "xor",
+              "values": [
+                0,
+                3,
+                3,
+                3,
+                1,
+                1,
+                3,
+                3
+              ]
+            }
+          ],
+          "reference_fit_counts": {
+            "position_matched": 94,
+            "normal_matched": 94,
+            "uv_matched": 94
+          },
+          "unmatched_examples": [],
+          "first_position_fits": [
+            [
+              [
+                "rotate_then_add",
+                0,
+                471851104
+              ],
+              [
+                "add_then_rotate",
+                0,
+                471851104
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                20,
+                1706590868
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                25,
+                2642477575
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                15,
+                1879084049
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                16,
+                1322682992
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                0,
+                1507699500
+              ],
+              [
+                "add_then_rotate",
+                0,
+                1507699500
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                13,
+                971365075
+              ],
+              [
+                "add_then_rotate",
+                19,
+                3600404271
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                3,
+                2587953085
+              ]
+            ]
+          ],
+          "prng_hypotheses_checked": 378048,
+          "prng_hits": []
+        },
+        {
+          "marker_offset": "0x4330",
+          "stride": 36,
+          "vertex_count": 71,
+          "descriptor": "62a4f2cc76cc79da61a4f3cf76cf7adaa4ec14559a55896e0101008101008101",
+          "small_byte_relations": [
+            {
+              "rows": [
+                0,
+                1
+              ],
+              "operation": "xor",
+              "values": [
+                3,
+                0,
+                1,
+                3,
+                0,
+                3,
+                3,
+                0
+              ]
+            }
+          ],
+          "reference_fit_counts": {
+            "position_matched": 71,
+            "normal_matched": 71,
+            "uv_matched": 71
+          },
+          "unmatched_examples": [],
+          "first_position_fits": [
+            [
+              [
+                "add_then_rotate",
+                4,
+                4268754788
+              ]
+            ],
+            [
+              [
+                "rotate_then_xor",
+                2,
+                242925833
+              ],
+              [
+                "xor_then_rotate",
+                30,
+                1134473282
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                5,
+                1900378405
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                25,
+                3336424153
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                1,
+                2529954401
+              ]
+            ],
+            [
+              [
+                "add_then_rotate",
+                4,
+                2476027012
+              ]
+            ],
+            [
+              [
+                "add_then_rotate",
+                16,
+                2980917936
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                25,
+                2636242265
+              ]
+            ]
+          ],
+          "prng_hypotheses_checked": 365376,
+          "prng_hits": []
+        },
+        {
+          "marker_offset": "0x43b0",
+          "stride": 36,
+          "vertex_count": 4,
+          "descriptor": "e9700a8056210ae01a8ff881aae1f62018101008080018189fed012882c70124",
+          "small_byte_relations": [],
+          "reference_fit_counts": {
+            "position_matched": 4,
+            "normal_matched": 4,
+            "uv_matched": 4
+          },
+          "unmatched_examples": [],
+          "first_position_fits": [
+            [
+              [
+                "rotate_then_xor",
+                0,
+                49152
+              ],
+              [
+                "xor_then_rotate",
+                0,
+                49152
+              ]
+            ],
+            [
+              [
+                "add_then_rotate",
+                2,
+                3710786562
+              ]
+            ],
+            [
+              [
+                "rotate_then_xor",
+                0,
+                4034591424
+              ],
+              [
+                "xor_then_rotate",
+                0,
+                4034591424
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                10,
+                2807617812
+              ],
+              [
+                "add_then_rotate",
+                22,
+                1156175414
+              ]
+            ]
+          ],
+          "prng_hypotheses_checked": 373824,
+          "prng_hits": []
+        },
+        {
+          "marker_offset": "0x4430",
+          "stride": 36,
+          "vertex_count": 205,
+          "descriptor": "55e9c44b05ef9a78ac173bb5fd12658880018000818001808713968302058601",
+          "small_byte_relations": [],
+          "reference_fit_counts": {
+            "position_matched": 205,
+            "normal_matched": 205,
+            "uv_matched": 205
+          },
+          "unmatched_examples": [],
+          "first_position_fits": [
+            [
+              [
+                "rotate_then_add",
+                0,
+                4042841088
+              ],
+              [
+                "add_then_rotate",
+                0,
+                4042841088
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                0,
+                3519505576
+              ],
+              [
+                "add_then_rotate",
+                0,
+                3519505576
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                0,
+                2333021420
+              ],
+              [
+                "add_then_rotate",
+                0,
+                2333021420
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                0,
+                2454811636
+              ],
+              [
+                "add_then_rotate",
+                0,
+                2454811636
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                0,
+                3652706848
+              ],
+              [
+                "add_then_rotate",
+                0,
+                3652706848
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                0,
+                2631166664
+              ],
+              [
+                "add_then_rotate",
+                0,
+                2631166664
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                3,
+                737217885
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                0,
+                1666072380
+              ],
+              [
+                "add_then_rotate",
+                0,
+                1666072380
+              ]
+            ]
+          ],
+          "prng_hypotheses_checked": 373824,
+          "prng_hits": []
+        }
+      ]
+    },
+    {
+      "file": "b_seedrop_coupon1.bin",
+      "buffers": [
+        {
+          "marker_offset": "0x1130",
+          "stride": 36,
+          "vertex_count": 91,
+          "descriptor": "df380a2152305beb8081810000810001a2b6e19f0bb015c24395474815a32887",
+          "small_byte_relations": [],
+          "reference_fit_counts": {
+            "position_unmatched": 24,
+            "normal_matched": 68,
+            "uv_matched": 71,
+            "position_matched": 67,
+            "normal_unmatched": 23,
+            "uv_unmatched": 20
+          },
+          "unmatched_examples": [
+            [
+              0,
+              "position"
+            ],
+            [
+              3,
+              "normal"
+            ],
+            [
+              3,
+              "uv"
+            ],
+            [
+              4,
+              "normal"
+            ],
+            [
+              5,
+              "position"
+            ],
+            [
+              6,
+              "normal"
+            ],
+            [
+              6,
+              "uv"
+            ],
+            [
+              11,
+              "normal"
+            ],
+            [
+              13,
+              "uv"
+            ],
+            [
+              14,
+              "uv"
+            ]
+          ],
+          "first_position_fits": [
+            [],
+            [
+              [
+                "rotate_then_add",
+                11,
+                996647659
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                1,
+                3360931390
+              ],
+              [
+                "add_then_rotate",
+                31,
+                3827949343
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                2,
+                779155810
+              ]
+            ],
+            [
+              [
+                "rotate_then_add",
+                14,
+                3352680526
+              ]
+            ],
+            [],
+            [
+              [
+                "rotate_then_add",
+                6,
+                4186661670
+              ]
+            ],
+            [
+              [
+                "add_then_rotate",
+                15,
+                3834534575
+              ]
+            ]
+          ],
+          "prng_hypotheses_checked": 373824,
+          "prng_hits": []
+        }
+      ]
+    }
+  ]
+}

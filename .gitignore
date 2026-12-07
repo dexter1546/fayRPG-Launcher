@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+publish/
+sign.env
+*.log
+*.pem
+!src/security/update-public.pem
+artifacts/
+
+# Own-backend client signing seeds and local identity exports
+native/fayguard/backend-config/*.key
+native/fayguard/backend-config/*hwid*.txt
+native/fayguard/obj/

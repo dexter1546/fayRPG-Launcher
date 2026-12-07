@@ -1,0 +1,61 @@
+{
+    "name": "fayrpg-launcher",
+    "productName": "fayRPG",
+    "version": "2.0.0",
+    "description": "fayRPG FiveM launcher",
+    "author": "fayRPG",
+    "private": true,
+    "main": "src/main/main.js",
+    "scripts": {
+        "start": "node scripts/dev.js",
+        "test": "node --test tests/*.test.js",
+        "test:native": "node scripts/test-native.js",
+        "keys:init": "node scripts/update-keys.js",
+        "check:auth": "node scripts/check-auth.js",
+        "package:server": "node scripts/package-server.js",
+        "build:app": "cmd /d /c native\\fayhwid\\build.cmd && cmd /d /c native\\fayguard\\build.cmd && node scripts/obfuscate.js && electron-builder --win --x64 --dir",
+        "shot": "node scripts/dev.js --shot=shot.png",
+        "dist": "npm run build:app && node scripts/publish.js"
+    },
+    "release": {
+        "channel": "stable",
+        "sequence": 11
+    },
+    "build": {
+        "appId": "com.fayrpg.launcher",
+        "productName": "fayRPG",
+        "copyright": "© fayRPG",
+        "directories": {
+            "output": "dist"
+        },
+        "files": [
+            "build/**/*",
+            "package.json"
+        ],
+        "extraMetadata": {
+            "main": "build/main/main.js"
+        },
+        "extraResources": [
+            {
+                "from": "native/bin/fayhwid.exe",
+                "to": "fayhwid.exe"
+            },
+            {
+                "from": "native/bin/fayguard-client.exe",
+                "to": "fayguard-client.exe"
+            }
+        ],
+        "win": {
+            "requestedExecutionLevel": "requireAdministrator",
+            "target": [
+                "dir"
+            ],
+            "icon": "src/assets/icon.ico"
+        }
+    },
+    "devDependencies": {
+        "electron": "^44.4.5",
+        "electron-builder": "^26.15.3",
+        "javascript-obfuscator": "5.9.0"
+    }
+}
